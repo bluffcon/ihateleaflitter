@@ -1,0 +1,11 @@
+execute positioned ~-5 ~ ~ run function ihateleaflitter:hating/scanstrip
+execute positioned ~4 ~ ~ run function ihateleaflitter:hating/scanstrip
+execute positioned ~3 ~ ~ run function ihateleaflitter:hating/scanstrip
+execute positioned ~2 ~ ~ run function ihateleaflitter:hating/scanstrip
+execute positioned ~1 ~ ~ run function ihateleaflitter:hating/scanstrip
+execute positioned ~ ~ ~ run function ihateleaflitter:hating/scanstrip
+execute positioned ~-1 ~ ~ run function ihateleaflitter:hating/scanstrip
+execute positioned ~-2 ~ ~ run function ihateleaflitter:hating/scanstrip
+execute positioned ~-3 ~ ~ run function ihateleaflitter:hating/scanstrip
+execute positioned ~-4 ~ ~ run function ihateleaflitter:hating/scanstrip
+execute positioned ~-5 ~ ~ run function ihateleaflitter:hating/scanstrip
