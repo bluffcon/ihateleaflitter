@@ -1,0 +1,50 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "poisonous_potato",
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "!food": {},
+                                "consumable": {
+                                    "animation": "brush",
+                                    "consume_seconds": 4,
+                                    "has_consume_particles": false,
+                                    "sound": {
+                                        "sound_id": "arbiterlib:sfx.leafblower.work",
+                                        "range": 4
+                                    },
+                                    "on_consume_effects": [
+                                        {
+                                            "type": "play_sound",
+                                            "sound": {
+                                                "sound_id": "arbiterlib:sfx.leafblower.done",
+                                                "range": 16
+                                            }
+                                        }
+                                    ]
+                                },
+                                "item_model": "arbiterlib:leafblower",
+                                "rarity": "common",
+                                "max_stack_size": 1,
+                                "item_name": {"translate": "item.arbiterlib.leafblower"},
+                                "lore": [
+                                    {"translate": "item.arbiterlib.leafblower.description","color": "gray","italic": false},
+                                    {"text":"ihateleaflitter","color": "blue","italic": false}
+                                ],
+                                "custom_data": {
+                                    "arbiterib": {"id": "leafblower", "namespace": "ihateleaflitter"}
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

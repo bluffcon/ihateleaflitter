@@ -1,0 +1,28 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "oak_planks",
+                    "functions": [
+                        {
+                            "function": "set_components",
+                            "components": {
+                                "item_model": "arbiterlib:oak_planks",
+                                "custom_data": {
+                                    "arbiterlib": {
+                                        "id": "oak_planks",
+                                        "namespace": "minecraft"
+                                    }
+                                },
+                                "item_name": [{"translate": "block.minecraft.oak_planks"},""]
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

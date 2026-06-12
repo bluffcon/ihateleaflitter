@@ -1,0 +1,7 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": [
+        "leaf_litter", "leaf_litter", "leaf_litter", "leaf_litter", "leaf_litter", "leaf_litter", "leaf_litter", "leaf_litter", "leaf_litter"
+    ],
+    "result": "oak_planks"
+}

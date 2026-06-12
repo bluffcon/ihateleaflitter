@@ -1,0 +1,36 @@
+{
+    "criteria": {
+        "x": {
+            "trigger": "consume_item",
+            "conditions": {
+                "item": {
+                    "predicates": {
+                        "custom_data": {
+                            "arbiterib": {"id": "leafblower", "namespace": "ihateleaflitter"}
+                        }
+                    }
+                },
+                "player": [
+                    {
+                        "condition": "entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "equipment": {
+                                "mainhand": {
+                                    "predicates": {
+                                        "custom_data": {
+                                            "arbiterib": {"id": "leafblower", "namespace": "ihateleaflitter"}
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "function": "ihateleaflitter:hating/use"
+    }
+}

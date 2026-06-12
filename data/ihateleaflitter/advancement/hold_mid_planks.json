@@ -1,0 +1,22 @@
+{
+    "criteria": {
+        "x": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "oak_planks",
+                        "predicates": {
+                            "custom_data": {
+                                "arbiterlib": {"id": "oak_planks", "namespace": "minecraft"}
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "function": "ihateleaflitter:make_them_normal"
+    }
+}
